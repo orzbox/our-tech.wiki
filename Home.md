@@ -4,7 +4,7 @@
 
 
 <div align="center"> 
-    <img src="./favicon.png" width="150px"/>
+    <img src="./pics/favicon.png" width="150px"/>
 	<br/>
      <a href="https://github.com/orzbox/our-tech/blob/master/LICENSE">
          <img src="https://img.shields.io/github/license/mashape/apistatus.svg?style=flat-square">
